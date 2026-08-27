@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ShopEase - AI Shopping Assistant</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+    <div class="logo"><h2>ShopEase</h2><p>AI Assistant</p></div>
+    <button class="new-chat" onclick="newChat()">+ New Chat</button>
+    <div class="menu">
+      <button onclick="showWelcome()">💬 Chat</button>
+      <button onclick="quickReply('Show me trending products')">🔥 Trending</button>
+      <button onclick="quickReply('What is your return policy')">📦 Returns</button>
+      <button onclick="quickReply('Track my order')">🚚 Track Order</button>
+    </div>
+  </aside>
+  <main class="main">
+    <header><h3>E-commerce Support Assistant</h3><span class="online">● Online</span></header>
+    <div id="chatBox" class="chat-box">
+      <div class="bot-msg">Hi! I'm ShopEase Bot. I can help you with Products, Pricing, Offers, Delivery, Payment & Returns. What are you looking for today?</div>
+    </div>
+    <div class="quick-help">
+      <button onclick="quickReply('Men shoes under 2000')">Shoes under 2000</button>
+      <button onclick="quickReply('What are payment methods')">Payment Options</button>
+      <button onclick="quickReply('Any offer today')">Today's Offer</button>
+    </div>
+    <div class="input-area">
+      <input type="text" id="userInput" placeholder="Ask about products, order, delivery..." onkeypress="if(event.key==='Enter')sendMessage()">
+      <button onclick="sendMessage()">➤</button>
+    </div>
+  </main>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
